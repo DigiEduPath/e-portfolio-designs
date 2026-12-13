@@ -1,0 +1,3 @@
+# The gallery page. The "Use this design" buttons fill in the GitHub username automatically.
+exclude:
+  - README.md

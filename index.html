@@ -1,0 +1,132 @@
+---
+layout: null
+---
+{%- assign owner = site.github.owner_name | default: "DigiEduPath" -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Choose your e-portfolio design</title>
+<meta name="description" content="Three free e-portfolio designs for GitHub Pages: Night Sky, Archway and Blueprint. Copy one, then fill in one text file.">
+<meta name="robots" content="noindex">
+<style>
+  :root{--night:#1E1438;--iris:#3D2C66;--orange:#B94E2F;--orange-dark:#9E3F22;--peach:#F6CDBB;--paper:#F4F1F8;--ink:#1B1530;--muted:#574B6E;--line:#9C8DB5;--petal:18px 18px 18px 4px}
+  *,*::before,*::after{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 system-ui,"Segoe UI",Roboto,Arial,sans-serif;overflow-wrap:break-word}
+  a{color:var(--orange-dark);text-underline-offset:3px}
+  :focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+  header{padding:48px 22px 40px;background:var(--night);color:#fff}
+  header > div,main,footer{max-width:1080px;margin:0 auto}
+  h1{margin:0 0 12px;font-size:clamp(2rem,6vw,3.2rem);line-height:1.1}
+  header p{max-width:60ch;margin:0;color:#E6DEEE}
+  main{padding:32px 22px 16px}
+  h2{margin:0 0 14px;font-size:1.5rem;line-height:1.2}
+  .designs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin:0 0 40px;padding:0;list-style:none}
+  .design{display:flex;flex-direction:column;padding:18px;border:1px solid var(--line);border-radius:var(--petal);background:#fff}
+  .design img{display:block;width:100%;height:auto;margin-bottom:16px;border:1px solid var(--line);border-radius:14px}
+  .design h2{margin-bottom:6px}
+  .design p{margin:0 0 16px;color:var(--muted)}
+  .buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border:2px solid var(--orange);border-radius:var(--petal);background:var(--orange);color:#fff;font-weight:700;text-decoration:none}
+  .btn:hover{background:var(--orange-dark);border-color:var(--orange-dark)}
+  .btn.ghost{background:#fff;color:var(--orange-dark)}
+  .btn.ghost:hover{background:var(--peach)}
+  .box{margin:0 0 28px;padding:22px 24px;border-radius:var(--petal);background:#fff;border-inline-start:6px solid var(--orange)}
+  .box.public{background:var(--peach);border-color:var(--orange-dark)}
+  .box p:last-child,.box ol:last-child,.box ul:last-child{margin-bottom:0}
+  ol,ul{padding-inline-start:1.3em}
+  li{margin-bottom:.35em}
+  footer{padding:8px 22px 40px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Choose your e-portfolio design</h1>
+    <p>Three free designs for a one-page portfolio on GitHub Pages. You copy one design, then fill in one text file. Each design is shown with the example of Amna Elnour, a fictional student. All three work on phones and computers, in English and in Arabic.</p>
+  </div>
+</header>
+<main>
+  <ul class="designs">
+    <li class="design">
+      <img src="previews/night-sky.webp" width="600" height="1049" alt="Phone view of the Night Sky design: a dark purple page with a small constellation, a glowing circle with initials, and a large name.">
+      <h2>Night Sky</h2>
+      <p>Dark and calm, with a small constellation. Your name glows, and the menu floats at the bottom of the screen.</p>
+      <div class="buttons">
+        <a class="btn ghost" href="../night-sky-portfolio-template/">See it live</a>
+        <a class="btn" data-repo="night-sky-portfolio-template" href="https://github.com/{{ owner }}/night-sky-portfolio-template/generate">Use this design</a>
+      </div>
+    </li>
+    <li class="design">
+      <img src="previews/archway.webp" width="600" height="1049" alt="Phone view of the Archway design: a warm, light page with an arch shape holding the initials, and a large serif name.">
+      <h2>Archway</h2>
+      <p>Warm and elegant, with arch shapes. Your projects sit in arched cards, and the contact box is a large arch.</p>
+      <div class="buttons">
+        <a class="btn ghost" href="../archway-portfolio-template/">See it live</a>
+        <a class="btn" data-repo="archway-portfolio-template" href="https://github.com/{{ owner }}/archway-portfolio-template/generate">Use this design</a>
+      </div>
+    </li>
+    <li class="design">
+      <img src="previews/blueprint.webp" width="600" height="1049" alt="Phone view of the Blueprint design: grid paper, a square frame with the initials, a bold name with a ruler under it, and a green dot next to the goal.">
+      <h2>Blueprint</h2>
+      <p>Clear and technical, like an engineer’s drawing: grid paper, a ruler under your name and a green “open to offers” dot.</p>
+      <div class="buttons">
+        <a class="btn ghost" href="../blueprint-portfolio-template/">See it live</a>
+        <a class="btn" data-repo="blueprint-portfolio-template" href="https://github.com/{{ owner }}/blueprint-portfolio-template/generate">Use this design</a>
+      </div>
+    </li>
+  </ul>
+
+  <section class="box public" aria-labelledby="public-title">
+    <h2 id="public-title">Before you tap “Use this design”: your copy will be public</h2>
+    <ul>
+      <li>A free GitHub Pages site needs a <strong>public</strong> repository. Anyone can see every file in it, every change and every old version, not only your web page.</li>
+      <li>Deleting something later does not remove it from the history. Put in only what you are happy for anyone in the world to see.</li>
+      <li>Never add your phone number, home address, camp or shelter name, ID or passport numbers, date of birth, family names, passwords or bank details.</li>
+      <li>In GitHub, open <strong>Settings → Emails</strong> and check that <strong>Keep my email addresses private</strong> is ticked before your first change.</li>
+      <li><strong>Your choices, your responsibility:</strong> you decide what you share and whether you publish. You are responsible for your own online safety. The designs and the handout are free and offered as they are: you use them at your own risk.</li>
+    </ul>
+  </section>
+
+  <section class="box" aria-labelledby="steps-title">
+    <h2 id="steps-title">Then: four steps</h2>
+    <ol>
+      <li><strong>Copy the design:</strong> tap <strong>Use this design</strong>, name the repository <code>portfolio</code>, choose <strong>Public</strong>, then <strong>Create repository</strong>.</li>
+      <li><strong>Check Pages:</strong> <strong>Settings → Pages</strong>: Deploy from a branch, <strong>main</strong>, <strong>/ (root)</strong>, <strong>Save</strong>.</li>
+      <li><strong>Edit index.md:</strong> replace one section of Amna’s text with yours, then <strong>Commit changes</strong>.</li>
+      <li><strong>See your page:</strong> wait 1–2 minutes and open the link shown in <strong>Settings → Pages</strong>.</li>
+    </ol>
+    <p>The README in your copy explains each step, the safety rules and what to do when something goes wrong.</p>
+  </section>
+
+  <section class="box" aria-labelledby="handout-title">
+    <h2 id="handout-title">Free handout: every step, with pictures</h2>
+    <p>19 pages: staying safe, your GitHub account, the four steps with screenshots, AI prompts, fixes for common problems, and the Arabic and photo add-ons.</p>
+    <div class="buttons">
+      <a class="btn" href="handout/Build-and-Launch-Your-E-Portfolio-v2.1.pdf">Download the PDF (1 MB)</a>
+      <a class="btn ghost" href="handout/Build-and-Launch-Your-E-Portfolio-v2.1.docx">Word file (0.8 MB)</a>
+    </div>
+  </section>
+
+  <section class="box" aria-labelledby="unsure-title">
+    <h2 id="unsure-title">Not sure which one?</h2>
+    <p>Pick any. All three use the same <code>index.md</code>, so you can move your text to another design later: copy the other design, then paste your text into its <code>index.md</code>.</p>
+  </section>
+</main>
+<footer>
+  <p>Designs and handout © 2026 Elena, licensed under CC BY-NC-SA 4.0, with an extra permission to use them free for your own personal portfolio. Fonts: SIL Open Font License 1.1.</p>
+  <p>Offered free and as is, without any warranty (section 5 of the licence). Each person who uses these materials is responsible for their own online safety and for what they publish.</p>
+</footer>
+<script>
+  // If the page could not fill in the GitHub username, take it from this page's address (username.github.io).
+  (function () {
+    var owner = location.hostname.split(".")[0];
+    if (!/\.github\.io$/.test(location.hostname)) return;
+    document.querySelectorAll("a[data-repo]").forEach(function (a) {
+      if (a.href.indexOf("YOUR-GITHUB-USERNAME") > -1) a.href = "https://github.com/" + owner + "/" + a.dataset.repo + "/generate";
+    });
+  })();
+</script>
+</body>
+</html>
