@@ -4,7 +4,7 @@ This repository publishes one page: a gallery of three free e-portfolio designs 
 
 It is not a template itself. To make your own portfolio, open the gallery page and choose a design: https://digiedupath.github.io/e-portfolio-designs/
 
-The free student handout is in the [`handout`](handout) folder, as a PDF and as a Word file. The gallery page links to both.
+The free student handout is in the [`handout`](handout) folder, as a PDF. The gallery page links to it.
 
 > [!IMPORTANT]
 > **Free, as is, and at your own risk.**
